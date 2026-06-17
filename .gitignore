@@ -88,3 +88,8 @@ web/icons/
 
 # Logs
 *.log
+
+
+
+flutter build web --dart-define=SUPABASE_URL=https://jucvyaruunegosyjeaah.supabase.co --dart-define=SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp1Y3Z5YXJ1dW5lZ29zeWplYWFoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODEzNzgyNDQsImV4cCI6MjA5Njk1NDI0NH0.sDrRUGU9ZEUlQ7MgaYmgrT2wbWs4ay6LO9z3dArY_qA
+.vercel
